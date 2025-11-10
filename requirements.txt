@@ -1,8 +1,6 @@
 # Environment and configuration
 python-dotenv
-
-# Jupyter and interactive development
-jupyterlab
+ipykernel
 ipywidgets
 jupyter-dash
 
@@ -13,9 +11,6 @@ pandas
 scipy
 scikit-learn
 matplotlib
-
-# Machine learning and NLP
-gensim
 torch
 transformers
 sentence-transformers
@@ -60,10 +55,7 @@ modal
 psutil
 setuptools
 speedtest-cli
-
-# Protocol buffers (updated for compatibility)
-protobuf>=5.0,<7.0
-
-# Additional compatibility specifications
-fsspec>=2023.1.0,<=2025.3.0
-pillow>=8.0,<11.0
+sentence_transformers
+feedparser
+protobuf==3.20.2
+wandb
